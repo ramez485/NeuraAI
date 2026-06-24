@@ -1,0 +1,1508 @@
+<!-- رقمي01205648577
+وسائل تواصل https://www.tiktok.com/@ramez_programming?_r=1&_t=ZS-97Rjv8JS3zo
+تليجرامt.me/Ramezsamy2011 -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeuraAI - Next Generation Artificial Intelligence Platform</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div id="loader" class="loader">
+  <div class="loader-content">
+    <div class="loader-logo">
+      <div class="loader-hex">
+        <svg viewBox="0 0 100 100" class="hex-svg">
+          <polygon points="50,5 90,27.5 90,72.5 50,95 10,72.5 10,27.5" fill="none" stroke="url(#loaderGrad)" stroke-width="2"/>
+          <defs>
+            <linearGradient id="loaderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a855f7"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <div class="loader-core"></div>
+      </div>
+      <h1 class="loader-title">NeuraAI</h1>
+      <p class="loader-subtitle">Initializing Neural Networks...</p>
+    </div>
+    <div class="loader-bar">
+      <div class="loader-progress" id="loaderProgress"></div>
+    </div>
+    <div class="loader-status" id="loaderStatus">Loading AI Models...</div>
+  </div>
+</div>
+
+<!-- Background System -->
+<div class="bg-system">
+  <canvas id="bgCanvas" class="bg-canvas"></canvas>
+  <div class="hex-grid" id="hexGrid"></div>
+  <div class="data-flow" id="dataFlow"></div>
+  <div class="gradient-orbs">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="orb orb-4"></div>
+  </div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="#" class="nav-logo">
+      <div class="logo-icon">
+        <svg viewBox="0 0 40 40" class="logo-svg">
+          <polygon points="20,3 35,12 35,28 20,37 5,28 5,12" fill="none" stroke="url(#logoGrad)" stroke-width="1.5"/>
+          <circle cx="20" cy="20" r="5" fill="url(#logoGrad)"/>
+          <defs>
+            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#a855f7"/>
+              <stop offset="100%" stop-color="#06b6d4"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </div>
+      <span class="logo-text">NeuraAI</span>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="#hero" class="nav-link active">Home</a></li>
+      <li><a href="#features" class="nav-link">Features</a></li>
+      <li><a href="#models" class="nav-link">Models</a></li>
+      <li><a href="#dashboard" class="nav-link">Dashboard</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#tools" class="nav-link">Tools</a></li>
+      <li><a href="#usecases" class="nav-link">Use Cases</a></li>
+      <li><a href="#blog" class="nav-link">Blog</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="#" class="btn-ghost">Sign In</a>
+      <a href="#" class="btn-primary">Start Free Trial</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge reveal">
+        <span class="badge-dot"></span>
+        <span>Powered by GPT-5 & Advanced Neural Networks</span>
+      </div>
+      <h1 class="hero-title reveal">
+        <span class="title-line">The Future of</span>
+        <span class="title-line gradient-text">Artificial Intelligence</span>
+        <span class="title-line">is Here</span>
+      </h1>
+      <p class="hero-description reveal">
+        NeuraAI is the world's most advanced AI platform, combining cutting-edge neural networks, 
+        large language models, and computer vision to transform how businesses operate. 
+        Experience unprecedented accuracy, speed, and intelligence in every interaction.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#pricing" class="btn-primary btn-lg">
+          <span>Start Free Trial</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+        <a href="#dashboard" class="btn-glass btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="5 3 19 12 5 21 5 3"/>
+          </svg>
+          <span>Watch Demo</span>
+        </a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat-item">
+          <div class="stat-value" data-target="2500000" data-suffix="+">0</div>
+          <div class="stat-label">Active Users</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-target="99.9" data-suffix="%" data-decimals="1">0</div>
+          <div class="stat-label">Uptime</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-target="500" data-suffix="M+">0</div>
+          <div class="stat-label">API Calls/Day</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-value" data-target="150" data-suffix="+">0</div>
+          <div class="stat-label">Countries</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="ai-visualization">
+        <div class="viz-core">
+          <div class="core-ring ring-1"></div>
+          <div class="core-ring ring-2"></div>
+          <div class="core-ring ring-3"></div>
+          <div class="core-center">
+            <svg viewBox="0 0 100 100" class="core-svg">
+              <circle cx="50" cy="50" r="45" fill="none" stroke="url(#coreGrad)" stroke-width="1" stroke-dasharray="4 4"/>
+              <circle cx="50" cy="50" r="30" fill="none" stroke="url(#coreGrad)" stroke-width="1"/>
+              <circle cx="50" cy="50" r="15" fill="url(#coreGrad)"/>
+              <defs>
+                <radialGradient id="coreGrad">
+                  <stop offset="0%" stop-color="#a855f7"/>
+                  <stop offset="100%" stop-color="#06b6d4"/>
+                </radialGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+        <div class="viz-nodes">
+          <div class="node node-1" style="--delay: 0s;"><span>LLM</span></div>
+          <div class="node node-2" style="--delay: 0.5s;"><span>NLP</span></div>
+          <div class="node node-3" style="--delay: 1s;"><span>CV</span></div>
+          <div class="node node-4" style="--delay: 1.5s;"><span>ML</span></div>
+          <div class="node node-5" style="--delay: 2s;"><span>DL</span></div>
+          <div class="node node-6" style="--delay: 2.5s;"><span>AI</span></div>
+        </div>
+        <div class="viz-connections"></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </div>
+</section>
+
+<!-- Trusted By Section -->
+<section class="trusted">
+  <div class="container">
+    <p class="trusted-label reveal">Trusted by industry leaders worldwide</p>
+    <div class="trusted-logos reveal">
+      <div class="logo-item">Microsoft</div>
+      <div class="logo-item">Google</div>
+      <div class="logo-item">Amazon</div>
+      <div class="logo-item">Tesla</div>
+      <div class="logo-item">Meta</div>
+      <div class="logo-item">Apple</div>
+      <div class="logo-item">Netflix</div>
+      <div class="logo-item">OpenAI</div>
+    </div>
+  </div>
+</section>
+
+<!-- Features Section -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Features</span>
+      <h2 class="section-title">Unmatched AI <span class="gradient-text">Capabilities</span></h2>
+      <p class="section-desc">Discover the comprehensive suite of AI tools and technologies that power the next generation of intelligent applications.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal" style="--delay: 0s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Neural Language Processing</h3>
+        <p class="feature-desc">Advanced NLP engine that understands context, sentiment, and intent with human-like comprehension across 95+ languages.</p>
+        <div class="feature-tags">
+          <span>NLP</span><span>Multi-language</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.1s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="3"/><path d="M12 1v6M12 17v6M4.22 4.22l4.24 4.24M15.54 15.54l4.24 4.24M1 12h6M17 12h6M4.22 19.78l4.24-4.24M15.54 8.46l4.24-4.24"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Computer Vision Suite</h3>
+        <p class="feature-desc">State-of-the-art image recognition, object detection, and visual analysis powered by transformer-based architectures.</p>
+        <div class="feature-tags">
+          <span>Vision</span><span>Detection</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.2s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Conversational AI</h3>
+        <p class="feature-desc">Build intelligent chatbots and virtual assistants that maintain context, handle complex queries, and learn from interactions.</p>
+        <div class="feature-tags">
+          <span>Chatbots</span><span>Context</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.3s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Document Intelligence</h3>
+        <p class="feature-desc">Extract, analyze, and summarize information from any document format including PDFs, images, and handwritten notes.</p>
+        <div class="feature-tags">
+          <span>OCR</span><span>Extraction</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.4s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Code Generation</h3>
+        <p class="feature-desc">Generate, debug, and optimize code in 50+ programming languages with intelligent suggestions and automated testing.</p>
+        <div class="feature-tags">
+          <span>Code</span><span>50+ Languages</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.5s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Content Generation</h3>
+        <p class="feature-desc">Create high-quality articles, marketing copy, social media posts, and creative content tailored to your brand voice.</p>
+        <div class="feature-tags">
+          <span>Writing</span><span>Creative</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.6s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Data Analytics</h3>
+        <p class="feature-desc">Transform raw data into actionable insights with predictive analytics, pattern recognition, and automated reporting.</p>
+        <div class="feature-tags">
+          <span>Analytics</span><span>Predictive</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.7s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Enterprise Security</h3>
+        <p class="feature-desc">Bank-grade encryption, SOC 2 compliance, GDPR ready, with advanced threat detection and zero-trust architecture.</p>
+        <div class="feature-tags">
+          <span>Security</span><span>Compliance</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.8s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Real-time Processing</h3>
+        <p class="feature-desc">Process millions of requests per second with sub-millisecond latency using our distributed edge computing network.</p>
+        <div class="feature-tags">
+          <span>Real-time</span><span>Edge</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 0.9s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Global Infrastructure</h3>
+        <p class="feature-desc">Deploy across 40+ regions worldwide with automatic failover, load balancing, and 99.99% guaranteed uptime SLA.</p>
+        <div class="feature-tags">
+          <span>Global</span><span>99.99% SLA</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 1s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Team Collaboration</h3>
+        <p class="feature-desc">Work together seamlessly with shared workspaces, version control, role-based access, and real-time collaboration tools.</p>
+        <div class="feature-tags">
+          <span>Teams</span><span>Collaboration</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 1.1s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Email Intelligence</h3>
+        <p class="feature-desc">Automate email workflows with smart categorization, response generation, sentiment analysis, and priority scoring.</p>
+        <div class="feature-tags">
+          <span>Email</span><span>Automation</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 1.2s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Video Analysis</h3>
+        <p class="feature-desc">Analyze video content in real-time with scene detection, object tracking, facial recognition, and automatic captioning.</p>
+        <div class="feature-tags">
+          <span>Video</span><span>Real-time</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 1.3s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">API & Integrations</h3>
+        <p class="feature-desc">Connect with 200+ platforms through our RESTful API, webhooks, SDKs for every major language, and pre-built connectors.</p>
+        <div class="feature-tags">
+          <span>API</span><span>200+ Integrations</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 1.4s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M18 20V10M12 20V4M6 20v-6"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Advanced Analytics Dashboard</h3>
+        <p class="feature-desc">Monitor AI performance, track usage metrics, visualize trends, and gain deep insights with customizable dashboards.</p>
+        <div class="feature-tags">
+          <span>Dashboard</span><span>Metrics</span>
+        </div>
+      </div>
+      <div class="feature-card reveal" style="--delay: 1.5s;">
+        <div class="feature-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/>
+          </svg>
+        </div>
+        <h3 class="feature-title">Custom Model Training</h3>
+        <p class="feature-desc">Train custom AI models on your proprietary data with our no-code interface, achieving state-of-the-art accuracy in hours.</p>
+        <div class="feature-tags">
+          <span>Training</span><span>Custom</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI Models Section -->
+<section class="models" id="models">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">AI Models</span>
+      <h2 class="section-title">State-of-the-Art <span class="gradient-text">AI Models</span></h2>
+      <p class="section-desc">Access our library of proprietary and open-source AI models, each optimized for specific tasks and industries.</p>
+    </div>
+    <div class="models-grid">
+      <div class="model-card reveal" style="--delay: 0s;">
+        <div class="model-header">
+          <div class="model-badge">Flagship</div>
+          <div class="model-icon">🧠</div>
+        </div>
+        <h3 class="model-name">NeuraGPT-5</h3>
+        <p class="model-desc">Our most powerful language model with 1.8 trillion parameters, excelling at reasoning, coding, and creative tasks.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Parameters</span><strong>1.8T</strong></div>
+          <div class="spec"><span>Context</span><strong>1M tokens</strong></div>
+          <div class="spec"><span>Speed</span><strong>120 tok/s</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>98%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="98"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.1s;">
+        <div class="model-header">
+          <div class="model-badge">Vision</div>
+          <div class="model-icon">👁️</div>
+        </div>
+        <h3 class="model-name">VisionX Pro</h3>
+        <p class="model-desc">Advanced multimodal vision model for image understanding, generation, and complex visual reasoning tasks.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Resolution</span><strong>8K</strong></div>
+          <div class="spec"><span>Objects</span><strong>10K+</strong></div>
+          <div class="spec"><span>Accuracy</span><strong>99.2%</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>96%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="96"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.2s;">
+        <div class="model-header">
+          <div class="model-badge">Audio</div>
+          <div class="model-icon">🎵</div>
+        </div>
+        <h3 class="model-name">AudioMind</h3>
+        <p class="model-desc">Ultra-realistic speech synthesis and recognition with emotion detection, accent adaptation, and music generation.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Languages</span><strong>120+</strong></div>
+          <div class="spec"><span>Voices</span><strong>500+</strong></div>
+          <div class="spec"><span>Latency</span><strong>50ms</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>95%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="95"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.3s;">
+        <div class="model-header">
+          <div class="model-badge">Code</div>
+          <div class="model-icon">💻</div>
+        </div>
+        <h3 class="model-name">CodeForge</h3>
+        <p class="model-desc">Specialized coding model trained on 2 trillion lines of code, capable of full-stack development and debugging.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Languages</span><strong>50+</strong></div>
+          <div class="spec"><span>Accuracy</span><strong>94%</strong></div>
+          <div class="spec"><span>Speed</span><strong>200 tok/s</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>94%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="94"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.4s;">
+        <div class="model-header">
+          <div class="model-badge">Medical</div>
+          <div class="model-icon">⚕️</div>
+        </div>
+        <h3 class="model-name">MediAI</h3>
+        <p class="model-desc">FDA-compliant medical AI for diagnostic assistance, drug discovery, and patient data analysis with clinical precision.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Accuracy</span><strong>99.5%</strong></div>
+          <div class="spec"><span>Specialties</span><strong>40+</strong></div>
+          <div class="spec"><span>Studies</span><strong>10M+</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>99%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="99"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.5s;">
+        <div class="model-header">
+          <div class="model-badge">Finance</div>
+          <div class="model-icon">📈</div>
+        </div>
+        <h3 class="model-name">FinPredict</h3>
+        <p class="model-desc">Advanced financial modeling for market prediction, risk assessment, fraud detection, and algorithmic trading strategies.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Prediction</span><strong>92%</strong></div>
+          <div class="spec"><span>Markets</span><strong>Global</strong></div>
+          <div class="spec"><span>Update</span><strong>Real-time</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>92%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="92"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.6s;">
+        <div class="model-header">
+          <div class="model-badge">Creative</div>
+          <div class="model-icon">🎨</div>
+        </div>
+        <h3 class="model-name">ArtGenius</h3>
+        <p class="model-desc">Generate stunning artwork, designs, and visual content with unprecedented quality and style control capabilities.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Styles</span><strong>1000+</strong></div>
+          <div class="spec"><span>Resolution</span><strong>16K</strong></div>
+          <div class="spec"><span>Speed</span><strong>2s/image</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>97%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="97"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.7s;">
+        <div class="model-header">
+          <div class="model-badge">Robotics</div>
+          <div class="model-icon">🤖</div>
+        </div>
+        <h3 class="model-name">RoboMind</h3>
+        <p class="model-desc">Embodied AI for robotics control, path planning, object manipulation, and autonomous navigation in complex environments.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Actions</span><strong>10K+</strong></div>
+          <div class="spec"><span>Environments</span><strong>500+</strong></div>
+          <div class="spec"><span>Success</span><strong>98%</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>93%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="93"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.8s;">
+        <div class="model-header">
+          <div class="model-badge">Translation</div>
+          <div class="model-icon">🌐</div>
+        </div>
+        <h3 class="model-name">LinguaFlow</h3>
+        <p class="model-desc">Real-time translation across 150+ languages with cultural context preservation and dialect adaptation capabilities.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Languages</span><strong>150+</strong></div>
+          <div class="spec"><span>Accuracy</span><strong>98%</strong></div>
+          <div class="spec"><span>Latency</span><strong>100ms</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>96%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="96"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 0.9s;">
+        <div class="model-header">
+          <div class="model-badge">Science</div>
+          <div class="model-icon">🔬</div>
+        </div>
+        <h3 class="model-name">SciBrain</h3>
+        <p class="model-desc">Scientific research assistant for hypothesis generation, literature review, experiment design, and data interpretation.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Papers</span><strong>50M+</strong></div>
+          <div class="spec"><span>Fields</span><strong>All</strong></div>
+          <div class="spec"><span>Accuracy</span><strong>95%</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>95%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="95"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 1s;">
+        <div class="model-header">
+          <div class="model-badge">Security</div>
+          <div class="model-icon">🛡️</div>
+        </div>
+        <h3 class="model-name">CyberShield</h3>
+        <p class="model-desc">AI-powered cybersecurity for threat detection, vulnerability assessment, incident response, and predictive defense.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Threats</span><strong>1M+/day</strong></div>
+          <div class="spec"><span>Detection</span><strong>99.8%</strong></div>
+          <div class="spec"><span>Response</span><strong>&lt;1s</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>98%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="98"></div></div>
+        </div>
+      </div>
+      <div class="model-card reveal" style="--delay: 1.1s;">
+        <div class="model-header">
+          <div class="model-badge">Education</div>
+          <div class="model-icon">📚</div>
+        </div>
+        <h3 class="model-name">EduMaster</h3>
+        <p class="model-desc">Personalized learning AI that adapts to each student's pace, style, and knowledge gaps for optimal educational outcomes.</p>
+        <div class="model-specs">
+          <div class="spec"><span>Subjects</span><strong>All</strong></div>
+          <div class="spec"><span>Levels</span><strong>K-PhD</strong></div>
+          <div class="spec"><span>Engagement</span><strong>94%</strong></div>
+        </div>
+        <div class="model-meter">
+          <div class="meter-label"><span>Performance</span><span>94%</span></div>
+          <div class="meter-bar"><div class="meter-fill" data-width="94"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Dashboard Preview -->
+<section class="dashboard" id="dashboard">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Dashboard</span>
+      <h2 class="section-title">Command Center for <span class="gradient-text">AI Operations</span></h2>
+      <p class="section-desc">Monitor, manage, and optimize all your AI workflows from a single, powerful dashboard designed for enterprise scale.</p>
+    </div>
+    <div class="dashboard-preview reveal">
+      <div class="dashboard-window">
+        <div class="window-header">
+          <div class="window-dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="window-title">NeuraAI Dashboard — Enterprise Control Panel</div>
+          <div class="window-actions">
+            <span>⚙️</span><span>🔔</span><span>👤</span>
+          </div>
+        </div>
+        <div class="window-body">
+          <div class="dash-sidebar">
+            <div class="dash-logo">NeuraAI</div>
+            <ul class="dash-nav">
+              <li class="active">📊 Overview</li>
+              <li>🤖 Models</li>
+              <li>📈 Analytics</li>
+              <li>⚡ Workflows</li>
+              <li>👥 Team</li>
+              <li>🔌 Integrations</li>
+              <li>⚙️ Settings</li>
+            </ul>
+          </div>
+          <div class="dash-main">
+            <div class="dash-topbar">
+              <h3>Welcome back, Admin</h3>
+              <div class="dash-search">🔍 Search models, workflows...</div>
+            </div>
+            <div class="dash-stats">
+              <div class="dash-stat-card">
+                <div class="stat-icon blue">📊</div>
+                <div class="stat-info">
+                  <div class="stat-num">2.4M</div>
+                  <div class="stat-txt">API Requests Today</div>
+                </div>
+                <div class="stat-trend up">+12.5%</div>
+              </div>
+              <div class="dash-stat-card">
+                <div class="stat-icon purple">⚡</div>
+                <div class="stat-info">
+                  <div class="stat-num">45ms</div>
+                  <div class="stat-txt">Avg Response Time</div>
+                </div>
+                <div class="stat-trend up">-8.2%</div>
+              </div>
+              <div class="dash-stat-card">
+                <div class="stat-icon green">✅</div>
+                <div class="stat-info">
+                  <div class="stat-num">99.99%</div>
+                  <div class="stat-txt">Success Rate</div>
+                </div>
+                <div class="stat-trend up">+0.02%</div>
+              </div>
+              <div class="dash-stat-card">
+                <div class="stat-icon orange">💰</div>
+                <div class="stat-info">
+                  <div class="stat-num">$48.2K</div>
+                  <div class="stat-txt">Monthly Savings</div>
+                </div>
+                <div class="stat-trend up">+23%</div>
+              </div>
+            </div>
+            <div class="dash-charts">
+              <div class="dash-chart">
+                <div class="chart-header">
+                  <h4>API Usage (Last 7 Days)</h4>
+                  <span class="chart-badge">Live</span>
+                </div>
+                <div class="chart-body">
+                  <div class="bar-chart">
+                    <div class="bar" style="--h: 60%; --d: 0s;"><span>Mon</span></div>
+                    <div class="bar" style="--h: 80%; --d: 0.1s;"><span>Tue</span></div>
+                    <div class="bar" style="--h: 45%; --d: 0.2s;"><span>Wed</span></div>
+                    <div class="bar" style="--h: 90%; --d: 0.3s;"><span>Thu</span></div>
+                    <div class="bar" style="--h: 75%; --d: 0.4s;"><span>Fri</span></div>
+                    <div class="bar" style="--h: 95%; --d: 0.5s;"><span>Sat</span></div>
+                    <div class="bar" style="--h: 70%; --d: 0.6s;"><span>Sun</span></div>
+                  </div>
+                </div>
+              </div>
+              <div class="dash-chart">
+                <div class="chart-header">
+                  <h4>Model Performance</h4>
+                  <span class="chart-badge">Real-time</span>
+                </div>
+                <div class="chart-body">
+                  <div class="line-chart">
+                    <svg viewBox="0 0 300 100" preserveAspectRatio="none">
+                      <defs>
+                        <linearGradient id="lineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                          <stop offset="0%" stop-color="#a855f7" stop-opacity="0.5"/>
+                          <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+                        </linearGradient>
+                      </defs>
+                      <path class="line-area" d="M0,80 L30,60 L60,70 L90,40 L120,50 L150,25 L180,35 L210,20 L240,30 L270,15 L300,25 L300,100 L0,100 Z" fill="url(#lineGrad)"/>
+                      <path class="line-path" d="M0,80 L30,60 L60,70 L90,40 L120,50 L150,25 L180,35 L210,20 L240,30 L270,15 L300,25" fill="none" stroke="#a855f7" stroke-width="2"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="dash-activity">
+              <h4>Recent Activity</h4>
+              <div class="activity-list">
+                <div class="activity-item">
+                  <div class="activity-dot green"></div>
+                  <div class="activity-content">
+                    <div class="activity-title">NeuraGPT-5 model deployed successfully</div>
+                    <div class="activity-time">2 minutes ago</div>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <div class="activity-dot blue"></div>
+                  <div class="activity-content">
+                    <div class="activity-title">New workflow "Customer Support" created</div>
+                    <div class="activity-time">15 minutes ago</div>
+                  </div>
+                </div>
+                <div class="activity-item">
+                  <div class="activity-dot purple"></div>
+                  <div class="activity-content">
+                    <div class="activity-title">API key rotated for production environment</div>
+                    <div class="activity-time">1 hour ago</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing Section -->
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Pricing</span>
+      <h2 class="section-title">Simple, Transparent <span class="gradient-text">Pricing</span></h2>
+      <p class="section-desc">Choose the plan that fits your needs. All plans include a 14-day free trial with no credit card required.</p>
+    </div>
+    <div class="pricing-toggle reveal">
+      <span class="toggle-label active" data-period="monthly">Monthly</span>
+      <button class="toggle-switch" id="pricingToggle">
+        <span class="toggle-knob"></span>
+      </button>
+      <span class="toggle-label" data-period="yearly">Yearly <span class="save-badge">Save 20%</span></span>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card reveal" style="--delay: 0s;">
+        <div class="plan-header">
+          <h3 class="plan-name">Starter</h3>
+          <p class="plan-desc">Perfect for individuals and small projects getting started with AI.</p>
+        </div>
+        <div class="plan-price">
+          <span class="price-currency">$</span>
+          <span class="price-amount" data-monthly="29" data-yearly="23">29</span>
+          <span class="price-period">/month</span>
+        </div>
+        <ul class="plan-features">
+          <li><span class="check">✓</span>100,000 API calls/month</li>
+          <li><span class="check">✓</span>Access to 5 AI models</li>
+          <li><span class="check">✓</span>Basic analytics dashboard</li>
+          <li><span class="check">✓</span>Email support (48h response)</li>
+          <li><span class="check">✓</span>1 team member</li>
+          <li><span class="check">✓</span>Community access</li>
+          <li><span class="check">✓</span>Standard rate limits</li>
+          <li><span class="check">✓</span>Basic integrations</li>
+        </ul>
+        <a href="#" class="btn-outline btn-block">Start Free Trial</a>
+      </div>
+      <div class="pricing-card featured reveal" style="--delay: 0.1s;">
+        <div class="plan-badge">Most Popular</div>
+        <div class="plan-header">
+          <h3 class="plan-name">Pro</h3>
+          <p class="plan-desc">For growing teams and businesses that need advanced AI capabilities.</p>
+        </div>
+        <div class="plan-price">
+          <span class="price-currency">$</span>
+          <span class="price-amount" data-monthly="99" data-yearly="79">99</span>
+          <span class="price-period">/month</span>
+        </div>
+        <ul class="plan-features">
+          <li><span class="check">✓</span>2,000,000 API calls/month</li>
+          <li><span class="check">✓</span>Access to all AI models</li>
+          <li><span class="check">✓</span>Advanced analytics & reports</li>
+          <li><span class="check">✓</span>Priority support (4h response)</li>
+          <li><span class="check">✓</span>Up to 10 team members</li>
+          <li><span class="check">✓</span>Custom model fine-tuning</li>
+          <li><span class="check">✓</span>Higher rate limits</li>
+          <li><span class="check">✓</span>All integrations + webhooks</li>
+          <li><span class="check">✓</span>API versioning</li>
+          <li><span class="check">✓</span>SSO authentication</li>
+        </ul>
+        <a href="#" class="btn-primary btn-block">Start Free Trial</a>
+      </div>
+      <div class="pricing-card reveal" style="--delay: 0.2s;">
+        <div class="plan-header">
+          <h3 class="plan-name">Enterprise</h3>
+          <p class="plan-desc">For large organizations requiring custom solutions and dedicated support.</p>
+        </div>
+        <div class="plan-price">
+          <span class="price-currency"></span>
+          <span class="price-amount custom">Custom</span>
+          <span class="price-period"></span>
+        </div>
+        <ul class="plan-features">
+          <li><span class="check">✓</span>Unlimited API calls</li>
+          <li><span class="check">✓</span>All models + custom training</li>
+          <li><span class="check">✓</span>Enterprise analytics suite</li>
+          <li><span class="check">✓</span>24/7 dedicated support</li>
+          <li><span class="check">✓</span>Unlimited team members</li>
+          <li><span class="check">✓</span>On-premise deployment option</li>
+          <li><span class="check">✓</span>Custom SLA guarantees</li>
+          <li><span class="check">✓</span>Dedicated account manager</li>
+          <li><span class="check">✓</span>Advanced security & compliance</li>
+          <li><span class="check">✓</span>Custom integrations & API</li>
+        </ul>
+        <a href="#contact" class="btn-outline btn-block">Contact Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI Tools Section -->
+<section class="tools" id="tools">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">AI Tools</span>
+      <h2 class="section-title">Powerful AI <span class="gradient-text">Tools Suite</span></h2>
+      <p class="section-desc">A comprehensive collection of AI-powered tools designed to automate, enhance, and revolutionize your workflow.</p>
+    </div>
+    <div class="tools-grid">
+      <div class="tool-card reveal" style="--delay: 0s;">
+        <div class="tool-icon">✍️</div>
+        <h3 class="tool-name">AI Writer</h3>
+        <p class="tool-desc">Generate blog posts, articles, marketing copy, and creative content in seconds with human-like quality.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.1s;">
+        <div class="tool-icon">🎨</div>
+        <h3 class="tool-name">Image Generator</h3>
+        <p class="tool-desc">Create stunning images, illustrations, and artwork from text descriptions with photorealistic quality.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.2s;">
+        <div class="tool-icon">💬</div>
+        <h3 class="tool-name">Chat Assistant</h3>
+        <p class="tool-desc">Intelligent conversational AI for customer support, research, brainstorming, and complex problem solving.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.3s;">
+        <div class="tool-icon">🎙️</div>
+        <h3 class="tool-name">Voice Synthesizer</h3>
+        <p class="tool-desc">Convert text to natural-sounding speech in 120+ languages with emotion and accent control.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.4s;">
+        <div class="tool-icon">📊</div>
+        <h3 class="tool-name">Data Analyzer</h3>
+        <p class="tool-desc">Upload datasets and get instant insights, visualizations, predictions, and actionable recommendations.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.5s;">
+        <div class="tool-icon">🔍</div>
+        <h3 class="tool-name">SEO Optimizer</h3>
+        <p class="tool-desc">Optimize content for search engines with keyword analysis, meta generation, and ranking predictions.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.6s;">
+        <div class="tool-icon">📝</div>
+        <h3 class="tool-name">Code Assistant</h3>
+        <p class="tool-desc">Write, debug, refactor, and explain code in 50+ programming languages with intelligent suggestions.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.7s;">
+        <div class="tool-icon">🎬</div>
+        <h3 class="tool-name">Video Creator</h3>
+        <p class="tool-desc">Generate professional videos from scripts with AI avatars, voiceovers, and automatic editing.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.8s;">
+        <div class="tool-icon">🌍</div>
+        <h3 class="tool-name">Translator Pro</h3>
+        <p class="tool-desc">Real-time translation across 150+ languages with context awareness and cultural adaptation.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 0.9s;">
+        <div class="tool-icon">📧</div>
+        <h3 class="tool-name">Email Composer</h3>
+        <p class="tool-desc">Craft perfect emails for any situation with tone adjustment, personalization, and A/B testing.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 1s;">
+        <div class="tool-icon">📑</div>
+        <h3 class="tool-name">Document Summarizer</h3>
+        <p class="tool-desc">Condense lengthy documents, research papers, and reports into concise, accurate summaries instantly.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+      <div class="tool-card reveal" style="--delay: 1.1s;">
+        <div class="tool-icon">🎯</div>
+        <h3 class="tool-name">Ad Copy Generator</h3>
+        <p class="tool-desc">Create high-converting ad copy for Google, Facebook, Instagram, and LinkedIn with A/B variants.</p>
+        <a href="#" class="tool-link">Try Now →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Use Cases Section -->
+<section class="usecases" id="usecases">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Use Cases</span>
+      <h2 class="section-title">AI Solutions for <span class="gradient-text">Every Industry</span></h2>
+      <p class="section-desc">Discover how organizations across industries are leveraging NeuraAI to transform their operations and drive growth.</p>
+    </div>
+    <div class="usecases-grid">
+      <div class="usecase-card reveal" style="--delay: 0s;">
+        <div class="usecase-visual marketing">
+          <div class="usecase-icon">📢</div>
+          <div class="usecase-glow"></div>
+        </div>
+        <div class="usecase-content">
+          <h3 class="usecase-title">Marketing</h3>
+          <p class="usecase-desc">Automate campaign creation, personalize customer journeys, predict conversion rates, and optimize ad spend with AI-driven marketing intelligence.</p>
+          <ul class="usecase-features">
+            <li>✓ Campaign automation</li>
+            <li>✓ Customer segmentation</li>
+            <li>✓ Predictive analytics</li>
+            <li>✓ Content personalization</li>
+          </ul>
+          <a href="#" class="usecase-link">Explore Marketing AI →</a>
+        </div>
+      </div>
+      <div class="usecase-card reveal" style="--delay: 0.1s;">
+        <div class="usecase-visual programming">
+          <div class="usecase-icon">💻</div>
+          <div class="usecase-glow"></div>
+        </div>
+        <div class="usecase-content">
+          <h3 class="usecase-title">Programming</h3>
+          <p class="usecase-desc">Accelerate development with AI code generation, automated testing, bug detection, and intelligent code review for faster shipping.</p>
+          <ul class="usecase-features">
+            <li>✓ Code generation</li>
+            <li>✓ Automated testing</li>
+            <li>✓ Bug detection</li>
+            <li>✓ Code review</li>
+          </ul>
+          <a href="#" class="usecase-link">Explore Dev AI →</a>
+        </div>
+      </div>
+      <div class="usecase-card reveal" style="--delay: 0.2s;">
+        <div class="usecase-visual design">
+          <div class="usecase-icon">🎨</div>
+          <div class="usecase-glow"></div>
+        </div>
+        <div class="usecase-content">
+          <h3 class="usecase-title">Design</h3>
+          <p class="usecase-desc">Generate stunning visuals, create brand assets, design UI/UX mockups, and iterate on creative concepts with AI-powered design tools.</p>
+          <ul class="usecase-features">
+            <li>✓ Visual generation</li>
+            <li>✓ Brand assets</li>
+            <li>✓ UI/UX mockups</li>
+            <li>✓ Style transfer</li>
+          </ul>
+          <a href="#" class="usecase-link">Explore Design AI →</a>
+        </div>
+      </div>
+      <div class="usecase-card reveal" style="--delay: 0.3s;">
+        <div class="usecase-visual education">
+          <div class="usecase-icon">🎓</div>
+          <div class="usecase-glow"></div>
+        </div>
+        <div class="usecase-content">
+          <h3 class="usecase-title">Education</h3>
+          <p class="usecase-desc">Personalize learning experiences, automate grading, create interactive content, and provide 24/7 tutoring with AI educational assistants.</p>
+          <ul class="usecase-features">
+            <li>✓ Personalized learning</li>
+            <li>✓ Automated grading</li>
+            <li>✓ Interactive content</li>
+            <li>✓ AI tutoring</li>
+          </ul>
+          <a href="#" class="usecase-link">Explore Education AI →</a>
+        </div>
+      </div>
+      <div class="usecase-card reveal" style="--delay: 0.4s;">
+        <div class="usecase-visual business">
+          <div class="usecase-icon">💼</div>
+          <div class="usecase-glow"></div>
+        </div>
+        <div class="usecase-content">
+          <h3 class="usecase-title">Business</h3>
+          <p class="usecase-desc">Streamline operations, automate workflows, enhance decision-making, and drive efficiency across every department with enterprise AI.</p>
+          <ul class="usecase-features">
+            <li>✓ Workflow automation</li>
+            <li>✓ Decision intelligence</li>
+            <li>✓ Process optimization</li>
+            <li>✓ Risk management</li>
+          </ul>
+          <a href="#" class="usecase-link">Explore Business AI →</a>
+        </div>
+      </div>
+      <div class="usecase-card reveal" style="--delay: 0.5s;">
+        <div class="usecase-visual content">
+          <div class="usecase-icon">✏️</div>
+          <div class="usecase-glow"></div>
+        </div>
+        <div class="usecase-content">
+          <h3 class="usecase-title">Content Creation</h3>
+          <p class="usecase-desc">Produce high-quality content at scale including articles, videos, podcasts, social posts, and multimedia with AI creative assistants.</p>
+          <ul class="usecase-features">
+            <li>✓ Article generation</li>
+            <li>✓ Video creation</li>
+            <li>✓ Social media</li>
+            <li>✓ Multimedia content</li>
+          </ul>
+          <a href="#" class="usecase-link">Explore Content AI →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonials Section -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Testimonials</span>
+      <h2 class="section-title">Loved by <span class="gradient-text">Industry Leaders</span></h2>
+      <p class="section-desc">See what our customers are saying about how NeuraAI has transformed their businesses and workflows.</p>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal" style="--delay: 0s;">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"NeuraAI has completely revolutionized our customer support. We've reduced response times by 80% and increased customer satisfaction scores to an all-time high. The AI understands context better than any tool we've used."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SM</div>
+          <div class="author-info">
+            <h4>Sarah Mitchell</h4>
+            <p>VP of Customer Success, TechCorp</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="--delay: 0.1s;">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"The code generation capabilities are mind-blowing. Our development team's productivity has tripled since we integrated NeuraAI. It's like having a senior engineer available 24/7 who never gets tired."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JC</div>
+          <div class="author-info">
+            <h4>James Chen</h4>
+            <p>CTO, InnovateLabs</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="--delay: 0.2s;">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"We've saved over $2M annually by automating our content creation pipeline with NeuraAI. The quality is indistinguishable from human-written content, and we can produce 10x more content than before."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">ER</div>
+          <div class="author-info">
+            <h4>Emily Rodriguez</h4>
+            <p>Marketing Director, GlobalMedia</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="--delay: 0.3s;">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"The predictive analytics models have given us unprecedented insight into market trends. We're making data-driven decisions faster than ever, and our revenue has grown 340% since implementation."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MK</div>
+          <div class="author-info">
+            <h4>Michael Kumar</h4>
+            <p>CEO, FinanceFirst</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="--delay: 0.4s;">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"As a design agency, NeuraAI's image generation tools have become indispensable. We can prototype concepts in minutes instead of days, allowing us to take on more clients and deliver exceptional work."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">LP</div>
+          <div class="author-info">
+            <h4>Lisa Park</h4>
+            <p>Creative Director, DesignStudio</p>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal" style="--delay: 0.5s;">
+        <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+        <p class="testimonial-text">"The enterprise security features gave us confidence to deploy AI across our entire organization. SOC 2 compliance, data encryption, and granular access controls make NeuraAI the only viable choice for us."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">DW</div>
+          <div class="author-info">
+            <h4>David Wilson</h4>
+            <p>CISO, SecureBank</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ Section -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">FAQ</span>
+      <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+      <p class="section-desc">Everything you need to know about NeuraAI. Can't find what you're looking for? Contact our support team.</p>
+    </div>
+    <div class="faq-container reveal">
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>What is NeuraAI and how does it work?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>NeuraAI is an advanced artificial intelligence platform that combines multiple AI models including large language models, computer vision, and specialized neural networks. It works by processing your inputs through our state-of-the-art AI models hosted on our global infrastructure, delivering accurate, contextual responses in milliseconds. You can access it via our web dashboard, API, or integrations with your existing tools.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>How accurate are the AI models?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Our flagship NeuraGPT-5 model achieves 98% accuracy on standard benchmarks, outperforming competitors in reasoning, coding, and creative tasks. Our specialized models like MediAI achieve 99.5% accuracy in medical diagnostics, and VisionX Pro reaches 99.2% in image recognition. All models are continuously trained and improved with the latest data and techniques.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Is my data secure with NeuraAI?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Absolutely. Security is our top priority. We use AES-256 encryption for data at rest and TLS 1.3 for data in transit. We're SOC 2 Type II certified, GDPR compliant, and HIPAA ready for healthcare customers. Your data is never used to train our models unless you explicitly opt-in. Enterprise customers can also deploy on-premise for complete data sovereignty.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Can I integrate NeuraAI with my existing tools?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! NeuraAI integrates seamlessly with over 200 platforms including Slack, Microsoft Teams, Salesforce, HubSpot, Zapier, WordPress, Shopify, and many more. We provide RESTful APIs, GraphQL endpoints, webhooks, and SDKs for Python, JavaScript, Go, Java, and Ruby. Our no-code integration builder also allows you to connect NeuraAI to any tool without writing code.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>What kind of support do you offer?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Support varies by plan. Starter plan includes email support with 48-hour response times and access to our comprehensive documentation and community forum. Pro plan adds priority support with 4-hour response times, live chat, and access to our AI specialists. Enterprise plan includes 24/7 dedicated support, a dedicated account manager, custom onboarding, and SLA-backed response guarantees.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Can I train custom AI models on my data?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes, Pro and Enterprise plans include custom model fine-tuning capabilities. You can upload your proprietary data through our secure interface, and our platform will fine-tune existing models or train new ones specifically for your use case. The process is no-code and typically takes just a few hours. Your custom models remain private and are only accessible to your organization.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>What are the rate limits and pricing structure?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Our pricing is usage-based with monthly quotas. Starter plan includes 100K API calls/month, Pro includes 2M calls/month, and Enterprise offers unlimited calls. All plans include a 14-day free trial with no credit card required. Overages are billed at competitive per-call rates. Annual billing saves 20%. We also offer volume discounts for high-usage customers.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">
+          <span>Do you offer a free trial?</span>
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Yes! Every plan comes with a 14-day free trial with full access to all features. No credit card required to start. You can upgrade, downgrade, or cancel at any time during or after the trial. We also offer a free tier with limited usage for developers who want to experiment before committing to a paid plan.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Blog Section -->
+<section class="blog" id="blog">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Blog</span>
+      <h2 class="section-title">Latest from <span class="gradient-text">NeuraAI Insights</span></h2>
+      <p class="section-desc">Stay updated with the latest AI trends, product updates, research breakthroughs, and industry insights from our team of experts.</p>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card featured reveal" style="--delay: 0s;">
+        <div class="blog-image">
+          <div class="blog-placeholder">
+            <span>🚀</span>
+          </div>
+          <div class="blog-category">Product Update</div>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span>📅 December 15, 2024</span>
+            <span>⏱️ 8 min read</span>
+          </div>
+          <h3 class="blog-title">Introducing NeuraGPT-5: Our Most Powerful AI Model Yet</h3>
+          <p class="blog-desc">We're thrilled to announce the launch of NeuraGPT-5, our flagship language model with 1.8 trillion parameters. Discover how it achieves unprecedented performance across reasoning, coding, and creative tasks.</p>
+          <a href="#" class="blog-link">Read Article →</a>
+        </div>
+      </div>
+      <div class="blog-card reveal" style="--delay: 0.1s;">
+        <div class="blog-image">
+          <div class="blog-placeholder"><span>🔬</span></div>
+          <div class="blog-category">Research</div>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span>📅 December 10, 2024</span>
+            <span>⏱️ 12 min read</span>
+          </div>
+          <h3 class="blog-title">The Future of Multimodal AI: Beyond Text and Images</h3>
+          <p class="blog-desc">Explore how multimodal AI is evolving to understand video, audio, 3D spaces, and sensory data, opening new possibilities for human-AI interaction.</p>
+          <a href="#" class="blog-link">Read Article →</a>
+        </div>
+      </div>
+      <div class="blog-card reveal" style="--delay: 0.2s;">
+        <div class="blog-image">
+          <div class="blog-placeholder"><span>🛡️</span></div>
+          <div class="blog-category">Security</div>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span>📅 December 5, 2024</span>
+            <span>⏱️ 6 min read</span>
+          </div>
+          <h3 class="blog-title">AI Security Best Practices for Enterprise Deployments</h3>
+          <p class="blog-desc">Learn the essential security measures every organization should implement when deploying AI at scale, from data protection to model security.</p>
+          <a href="#" class="blog-link">Read Article →</a>
+        </div>
+      </div>
+      <div class="blog-card reveal" style="--delay: 0.3s;">
+        <div class="blog-image">
+          <div class="blog-placeholder"><span>💡</span></div>
+          <div class="blog-category">Tutorial</div>
+        </div>
+        <div class="blog-content">
+          <div class="blog-meta">
+            <span>📅 November 28, 2024</span>
+            <span>⏱️ 10 min read</span>
+          </div>
+          <h3 class="blog-title">Building Your First AI Workflow: A Step-by-Step Guide</h3>
+          <p class="blog-desc">A comprehensive tutorial on creating automated AI workflows using NeuraAI's visual builder, from simple tasks to complex multi-step processes.</p>
+          <a href="#" class="blog-link">Read Article →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">Contact</span>
+      <h2 class="section-title">Get in <span class="gradient-text">Touch</span></h2>
+      <p class="section-desc">Have questions? Our team is here to help. Reach out and we'll respond within 24 hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Let's Start a Conversation</h3>
+        <p>Whether you're exploring AI solutions for your business or need technical assistance, our team of experts is ready to help you succeed.</p>
+        <div class="contact-methods">
+          <div class="contact-method">
+            <div class="method-icon">📧</div>
+            <div class="method-info">
+              <h4>Email Us</h4>
+              <p>ramezsamy128@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon">📞</div>
+            <div class="method-info">
+              <h4>Call Us</h4>
+              <p>01205648577</p>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon">📍</div>
+            <div class="method-info">
+              <h4>Visit Us</h4>
+              <p>San Francisco, CA</p>
+            </div>
+          </div>
+          <div class="contact-method">
+            <div class="method-icon">💬</div>
+            <div class="method-info">
+              <h4>Live Chat</h4>
+              <p>Available 24/7</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-socials">
+          <a href="https://www.tiktok.com/@ramez_programming?_r=1&_t=ZS-97Rjv8JS3zo" class="social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005.8 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1.84-.1z"/></svg>
+          </a>
+          <a href="t.me/Ramezsamy2011" class="social-link" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+          <a href="https://github.com/ramez485" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="tel:01205648577" class="social-link" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1 1 0 00-1.02.24l-2.2 2.2a15.07 15.07 0 01-6.59-6.58l2.2-2.21a.96.96 0 00.25-1A11.36 11.36 0 018.5 4a1 1 0 00-1-1H4a1 1 0 00-1 1 17 17 0 0017 17 1 1 0 001-1v-3.5a1 1 0 00-1-1z"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="ramez samy" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="ramezsamy128@gmail.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="company">Company</label>
+            <input type="text" id="company" placeholder="Your Company">
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" required>
+              <option value="">Select a topic</option>
+              <option>General Inquiry</option>
+              <option>Sales Question</option>
+              <option>Technical Support</option>
+              <option>Partnership</option>
+              <option>Enterprise Plan</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        <button type="submit" class="btn-primary btn-block">
+          <span>Send Message</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 40 40" class="logo-svg">
+              <polygon points="20,3 35,12 35,28 20,37 5,28 5,12" fill="none" stroke="url(#footerGrad)" stroke-width="1.5"/>
+              <circle cx="20" cy="20" r="5" fill="url(#footerGrad)"/>
+              <defs>
+                <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#a855f7"/>
+                  <stop offset="100%" stop-color="#06b6d4"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <span class="logo-text">NeuraAI</span>
+        </a>
+        <p class="footer-desc">The world's most advanced AI platform, empowering businesses and individuals to achieve extraordinary results through artificial intelligence.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005.8 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1.84-.1z"/></svg>
+          </a>
+          <a href="#" aria-label="Telegram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0a12 12 0 00-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+          </a>
+          <a href="#" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+          </a>
+          <a href="#" aria-label="Phone">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 15.5c-1.25 0-2.45-.2-3.57-.57a1 1 0 00-1.02.24l-2.2 2.2a15.07 15.07 0 01-6.59-6.58l2.2-2.21a.96.96 0 00.25-1A11.36 11.36 0 018.5 4a1 1 0 00-1-1H4a1 1 0 00-1 1 17 17 0 0017 17 1 1 0 001-1v-3.5a1 1 0 00-1-1z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#models">AI Models</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#tools">AI Tools</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Changelog</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Partners</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">API Reference</a></li>
+            <li><a href="#">Tutorials</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Status</a></li>
+            <li><a href="#">Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+            <li><a href="#">GDPR</a></li>
+            <li><a href="#">Security</a></li>
+            <li><a href="#">Compliance</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 NeuraAI. All rights reserved. Built with ❤️ by <strong>Ramez</strong></p>
+      <div class="footer-badges">
+        <span class="badge">🔒 SOC 2 Certified</span>
+        <span class="badge">✅ GDPR Compliant</span>
+        <span class="badge">⚡ 99.99% Uptime</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">
+  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+    <polyline points="18 15 12 9 6 15"/>
+  </svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+<!-- رقمي01205648577
+وسائل تواصل https://www.tiktok.com/@ramez_programming?_r=1&_t=ZS-97Rjv8JS3zo
+تليجرامt.me/Ramezsamy2011 -->
